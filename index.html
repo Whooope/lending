@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<title>Рост WB/Ozon</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  font-family:'Sora',sans-serif;
+  background:#050505;
+  color:white;
+  line-height:1.8;
+}
+
+.container{
+  width:90%;
+  max-width:1100px;
+  margin:auto;
+}
+
+section{
+  padding:120px 0;
+}
+
+h1{
+  font-size:60px;
+  font-weight:800;
+  margin-bottom:20px;
+}
+
+h2{
+  font-size:38px;
+  margin-bottom:30px;
+}
+
+p{
+  color:#aaa;
+  margin-bottom:18px;
+  font-size:17px;
+}
+
+.btn{
+  padding:16px 34px;
+  background:#ff4d4d;
+  border:none;
+  border-radius:12px;
+  color:white;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.sticky{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+}
+
+/* блоки */
+.accordion-item{
+  background:#111;
+  border-radius:12px;
+  margin-bottom:15px;
+}
+
+.accordion-header{
+  padding:20px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.accordion-content{
+  max-height:0;
+  overflow:hidden;
+  transition:0.4s;
+  padding:0 20px;
+}
+
+.accordion-item.active .accordion-content{
+  max-height:2000px;
+  padding:20px;
+}
+
+/* кейсы */
+.case{
+  background:#111;
+  border-radius:12px;
+  margin-bottom:15px;
+}
+
+.case-header{
+  padding:20px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.case-content{
+  max-height:0;
+  overflow:hidden;
+  transition:0.4s;
+  padding:0 20px;
+}
+
+.case.active .case-content{
+  max-height:2500px;
+  padding:20px;
+}
+
+/* форма */
+input{
+  width:100%;
+  padding:15px;
+  margin-bottom:10px;
+  border:none;
+  border-radius:10px;
+}
+
+.form{
+  max-width:420px;
+  margin:auto;
+}
+</style>
+</head>
+
+<body>
+
+<div class="sticky">
+<a href="#form"><button class="btn">Получить разбор</button></a>
+</div>
+
+<div class="container">
+
+<!-- HERO -->
+<section>
+<h1>Почему одни делают миллионы на WB и Ozon, а другие топчутся на месте</h1>
+
+<p>
+Скорее всего, вы уже пробовали что-то делать:
+меняли карточки, запускали рекламу, снижали цену.
+</p>
+
+<p>
+И вроде бы действия есть…  
+но результата либо нет, либо он нестабильный.
+</p>
+
+<p>
+Сегодня есть ключевая проблема:
+люди не понимают, как на самом деле работает рост на маркетплейсах.
+</p>
+
+<p>
+И пока этого понимания нет — любые действия превращаются в хаос.
+</p>
+
+<p style="color:#ff4d4d;">
+Осталось 5 бесплатных разборов — дальше закроем запись
+</p>
+
+<button class="btn">Получить разбор + бонус</button>
+</section>
+
+<!-- ПРОГРЕВ -->
+<section>
+<h2>Почему 90% селлеров не зарабатывают</h2>
+
+<div class="accordion-item">
+<div class="accordion-header" onclick="toggle(this)">
+Ошибка №1 — хаос действий (самая частая проблема)
+</div>
+<div class="accordion-content">
+
+<p>
+Люди делают всё подряд:
+меняют карточки, тестируют рекламу, смотрят ролики.
+</p>
+
+<p>
+Но нет главного — системы.
+</p>
+
+<p>
+А без системы нет повторяемого результата.
+</p>
+
+<p>
+Именно поэтому продажи либо стоят на месте,
+либо скачут.
+</p>
+
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header" onclick="toggle(this)">
+Ошибка №2 — отсутствие аналитики
+</div>
+<div class="accordion-content">
+
+<p>
+Без цифр невозможно принимать решения.
+</p>
+
+<p>
+Вы не понимаете:
+</p>
+
+<p>
+— какая реклама приносит прибыль  
+
+— какие товары стоит масштабировать  
+
+— где вы теряете деньги  
+</p>
+
+<p>
+В итоге решения принимаются “на ощущениях”.
+</p>
+
+</div>
+</div>
+
+</section>
+
+<!-- ГЛУБОКИЙ ПРОГРЕВ -->
+<section>
+<h2>Как на самом деле растут продажи</h2>
+
+<p>
+Рост на маркетплейсах — это не магия и не удача.
+</p>
+
+<p>
+Это всегда система из трёх элементов:
+</p>
+
+<p>
+— трафик  
+
+— конверсия  
+
+— экономика  
+</p>
+
+<p>
+Если хотя бы один элемент ломается — весь бизнес начинает проседать.
+</p>
+
+<p>
+Поэтому “сделать карточку” или “запустить рекламу” недостаточно.
+</p>
+
+<p>
+Нужна система, которая связывает всё вместе.
+</p>
+
+</section>
+
+<!-- ЭКСПЕРТ -->
+<section>
+<h2>Почему мы можем это делать</h2>
+
+<p>
+Сергей Липатов — действующий селлер  
+с оборотом более 11 млн ₽ в месяц.
+</p>
+
+<p>
+Это не теория.  
+Это реальные деньги, реальные кабинеты и реальные результаты.
+</p>
+
+<p>
+Мы не тестируем на клиентах —  
+мы внедряем то, что уже работает.
+</p>
+
+</section>
+
+<!-- КЕЙСЫ -->
+<section>
+<h2>Кейсы</h2>
+
+<div class="case">
+<div class="case-header" onclick="toggleCase(this)">
+С 0 до 1 000 000 ₽ за 2 месяца
+</div>
+<div class="case-content">
+
+<p><strong>Ситуация:</strong></p>
+<p>
+Клиент только вышел на маркетплейс.
+Продаж не было вообще.
+</p>
+
+<p><strong>Проблема:</strong></p>
+<p>
+Карточки не заходили, не было стратегии.
+</p>
+
+<p><strong>Что сделали:</strong></p>
+<p>
+— полностью переработали упаковку  
+
+— сделали SEO  
+
+— запустили рекламу  
+</p>
+
+<p><strong>Результат:</strong></p>
+<p>
+1 000 000 ₽ оборота за 2 месяца
+</p>
+
+</div>
+</div>
+
+</section>
+
+<!-- БОНУС -->
+<section>
+<h2>🎁 Что вы получите</h2>
+
+<p>
+Мы разберём ваш кабинет и покажем:
+</p>
+
+<p>
+— где вы теряете деньги  
+<
+ какие товары можно масштабировать  
+<
+ какие ошибки мешают росту  
+<
+ план действий  
+</p>
+
+<p style="color:#ff4d4d;">
+Осталось 5 мест
+</p>
+
+</section>
+
+<!-- ФОРМА -->
+<section id="form">
+<h2>Оставить заявку</h2>
+
+<div class="form">
+<form id="leadForm">
+<input type="text" id="name" placeholder="Имя">
+<input type="text" id="phone" placeholder="Телефон">
+<button class="btn">Получить разбор</button>
+</form>
+<p id="status"></p>
+</div>
+</section>
+
+</div>
+
+<script>
+function toggle(el){el.parentElement.classList.toggle("active");}
+function toggleCase(el){el.parentElement.classList.toggle("active");}
+
+document.getElementById("leadForm").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  const TOKEN="8799583773:AAGEhoEglFpY2dt94PXvdU2paLaiGWvM0p4";
+  const CHAT_ID="1125592864";
+
+  const name=document.getElementById("name").value;
+  const phone=document.getElementById("phone").value;
+
+  fetch(`https://api.telegram.org/bot${TOKEN}/sendMessage`,{
+    method:"POST",
+    headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({
+      chat_id:CHAT_ID,
+      text:`Заявка:\n${name}\n${phone}`
+    })
+  }).then(()=>{
+    document.getElementById("status").innerText="Отправлено 🚀";
+  });
+});
+</script>
+
+</body>
+</html>
